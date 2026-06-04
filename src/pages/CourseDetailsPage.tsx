@@ -370,7 +370,7 @@ export default function CourseDetailsPage() {
       <div className="min-h-screen bg-white text-slate-950">
         <div className="grid min-h-screen lg:grid-cols-[320px_1fr]">
           <aside className="border-r border-slate-200 bg-[#f8fafc] lg:sticky lg:top-0 lg:h-screen lg:overflow-y-auto">
-            <div className="p-4 md:p-7">
+            <div className="p-7">
               <button
                 onClick={() => setView('overview')}
                 className="mb-6 inline-flex items-center gap-2 rounded-full bg-white px-4 py-2 text-xs font-medium text-slate-700 shadow-sm hover:bg-slate-100"
@@ -690,7 +690,7 @@ export default function CourseDetailsPage() {
         <aside className="lg:sticky lg:top-8 lg:self-start">
           <div className="overflow-hidden rounded-lg bg-white shadow-2xl shadow-slate-200">
             <img src={course.thumbnail} alt={course.title} className="aspect-[16/9] w-full object-cover" />
-            <div className="p-4 md:p-7">
+            <div className="p-7">
               <div className="mb-4 rounded-full bg-slate-50 px-4 py-3 text-center text-sm text-black">
                 {progressLabel(progress)}
               </div>
