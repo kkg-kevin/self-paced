@@ -146,6 +146,142 @@ export const mockCourses: Course[] = [
             resources: []
           }
         ]
+      },
+      {
+        id: 'm4',
+        title: 'Advanced Python and AI Sessions',
+        lessons: [
+          {
+            id: 'l9',
+            title: 'Introduction to GPT',
+            status: 'not-started',
+            duration: '35 min',
+            description: 'Explore how generative AI tools can support classroom coding and content creation.',
+            resources: []
+          },
+          {
+            id: 'l10',
+            title: 'AI-Powered Human Detection',
+            status: 'not-started',
+            duration: '40 min',
+            description: 'Understand how AI systems detect humans in images and video workflows.',
+            resources: [
+              { id: 'r6', title: 'Human Detection Workflow Guide', type: 'pdf', url: '#' }
+            ]
+          },
+          {
+            id: 'l11',
+            title: 'Natural Language Processing',
+            status: 'not-started',
+            duration: '38 min',
+            description: 'Learn how computers process, classify, and respond to human language.',
+            resources: []
+          },
+          {
+            id: 'l12',
+            title: 'Mastering Object Detection',
+            status: 'not-started',
+            duration: '42 min',
+            description: 'Build a foundation in detecting and labeling objects in visual data.',
+            resources: []
+          },
+          {
+            id: 'l13',
+            title: 'Hand Pose Classification',
+            status: 'not-started',
+            duration: '36 min',
+            description: 'Classify hand gestures and understand pose-based interaction systems.',
+            resources: []
+          },
+          {
+            id: 'l14',
+            title: 'Introduction Machine Learning',
+            status: 'not-started',
+            duration: '45 min',
+            description: 'Learn the basic workflow of training, testing, and applying machine learning models.',
+            resources: []
+          },
+          {
+            id: 'l15',
+            title: 'Introduction to Robotics with Python',
+            status: 'not-started',
+            duration: '48 min',
+            description: 'Connect Python programming concepts to robotics control and automation.',
+            resources: []
+          },
+          {
+            id: 'l16',
+            title: 'Capstone Project',
+            status: 'not-started',
+            duration: '60 min',
+            description: 'Plan and build a project that combines Python, AI, and classroom learning outcomes.',
+            resources: []
+          },
+          {
+            id: 'l17',
+            title: 'Closing Ceremony',
+            status: 'not-started',
+            duration: '20 min',
+            description: 'Review learning milestones and prepare for final reflection and next steps.',
+            resources: []
+          },
+          {
+            id: 'l18',
+            title: 'PictoBlox Power Quiz: Demonstrating Python Mastery',
+            status: 'not-started',
+            duration: '25 min',
+            description: 'Complete a quiz that checks your understanding of Python and applied coding concepts.',
+            resources: []
+          },
+          {
+            id: 'l19',
+            title: 'Functions and Modular Code',
+            status: 'not-started',
+            duration: '32 min',
+            description: 'Organize programs into reusable functions and smaller logical modules.',
+            resources: []
+          },
+          {
+            id: 'l20',
+            title: 'Working with Files',
+            status: 'not-started',
+            duration: '34 min',
+            description: 'Read, write, and manage files in Python for practical classroom projects.',
+            resources: []
+          },
+          {
+            id: 'l21',
+            title: 'Computer Vision Basics',
+            status: 'not-started',
+            duration: '44 min',
+            description: 'Understand the core ideas behind image processing and computer vision systems.',
+            resources: []
+          },
+          {
+            id: 'l22',
+            title: 'Classroom Coding Activities',
+            status: 'not-started',
+            duration: '30 min',
+            description: 'Design short classroom activities that help learners practice Python concepts.',
+            resources: []
+          },
+          {
+            id: 'l23',
+            title: 'Portfolio Review',
+            status: 'not-started',
+            duration: '30 min',
+            description: 'Review completed work and prepare a portfolio of learning evidence.',
+            resources: []
+          },
+          {
+            id: 'l24',
+            title: 'Final Project',
+            status: 'not-started',
+            duration: '60 min',
+            description: 'Complete and present a final project that demonstrates course mastery.',
+            resources: []
+          }
+        ]
       }
     ]
   },
