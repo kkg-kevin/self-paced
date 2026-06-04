@@ -222,3 +222,42 @@
     line-height: 1.5;
   }
 }
+
+@layer base {
+  /* Improve global responsiveness without changing component behavior */
+  *, *::before, *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    /* fluid-but-controlled base font-size for better small-screen layout */
+    font-size: clamp(14px, 0.9375rem + 0.3vw, 16px);
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  img, picture, video, svg {
+    max-width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  p, li, h1, h2, h3, h4, h5, h6 {
+    word-break: break-word;
+    overflow-wrap: anywhere;
+  }
+
+  button, input, select, textarea {
+    max-width: 100%;
+  }
+
+  /* Utility class for targeted small-screen padding reductions if needed elsewhere */
+  .sm-reduce-padding {
+    padding: 0.75rem !important;
+  }
+}

@@ -41,7 +41,7 @@ export default function CourseCard({ course }: CourseCardProps) {
         </div>
       </div>
 
-      <div className="p-5">
+      <div className="p-4 md:p-5">
         <h3 className="text-lg font-semibold text-card-foreground mb-2 group-hover:text-primary transition-colors">
           {course.title}
         </h3>
